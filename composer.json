@@ -1,0 +1,8 @@
+{
+    "name": "yourname/project",
+    "description": "My PHP project",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    }
+}
